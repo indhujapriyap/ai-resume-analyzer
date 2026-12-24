@@ -1,0 +1,13 @@
+Before prompt fix
+resume_03.pdf: wrong years - 0.0
+Skill precision: 1.00
+Skill recall: 1.00
+Name and years accuracy: 0.94
+Average score difference: 0.00
+
+After prompt fix
+Skill precision: 1.00
+Skill recall: 1.00
+Name and years accuracy: 1.00
+Average score difference: 0.00
+
