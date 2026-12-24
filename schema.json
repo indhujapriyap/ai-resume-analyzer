@@ -1,0 +1,8 @@
+{
+  "candidate_name": "text or null",
+  "skills": ["text"],
+  "years_of_experience": "number or null",
+  "education": ["text"],
+  "strengths": ["text"],
+  "gaps": ["text"]
+}

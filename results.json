@@ -1,0 +1,172 @@
+{
+  "resume_01.pdf": {
+    "candidate_name": "Priya Raman",
+    "skills": [
+      "Python",
+      "SQL",
+      "Power BI",
+      "Excel",
+      "Pandas"
+    ],
+    "years_of_experience": 3,
+    "education": [
+      "BSc Computer Science, Lakeview College, 2022"
+    ],
+    "strengths": [
+      "Clear experience in building Power BI dashboards and automating reports",
+      "Quantifiable achievements in reporting time reduction"
+    ],
+    "gaps": [
+      "Lack of detailed contact information such as phone number",
+      "Limited description of past projects outside of standard bullet points"
+    ]
+  },
+  "resume_02.pdf": {
+    "candidate_name": "Arjun Mehta",
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "MySQL",
+      "Docker",
+      "Git",
+      "REST APIs"
+    ],
+    "years_of_experience": 5,
+    "education": [
+      "BE Information Technology, Riverside Engineering College, 2021"
+    ],
+    "strengths": [
+      "Demonstrated ability to improve system performance, such as optimizing MySQL queries to speed up the order page.",
+      "Experience in modernizing infrastructure by containerizing services with Docker."
+    ],
+    "gaps": [
+      "Lack of contact phone number in the contact details.",
+      "Absence of certifications or advanced educational degrees."
+    ]
+  },
+  "resume_03.pdf": {
+    "candidate_name": "Sneha Iyer",
+    "skills": [
+      "Python",
+      "NumPy",
+      "Pandas",
+      "Scikit-learn"
+    ],
+    "years_of_experience": null,
+    "education": [
+      "MSc Data Science, Hillside University, 2026",
+      "BSc Mathematics, Hillside University, 2024"
+    ],
+    "strengths": [
+      "Clear academic background in Mathematics and Data Science",
+      "Practical project experience with Python and machine learning models"
+    ],
+    "gaps": [
+      "No professional work experience listed",
+      "No contact phone number provided"
+    ]
+  },
+  "resume_04.pdf": {
+    "candidate_name": "Rahul Verma",
+    "skills": [
+      "SEO",
+      "Google Ads",
+      "Email Marketing",
+      "Canva"
+    ],
+    "years_of_experience": 4,
+    "education": [],
+    "strengths": [
+      "Proven track record of significantly increasing website traffic",
+      "Experience in managing advertising budgets for multiple products"
+    ],
+    "gaps": [
+      "Education details are missing",
+      "Experience prior to 2022 is missing"
+    ]
+  },
+  "resume_05.pdf": {
+    "candidate_name": "Fatima Sheikh",
+    "skills": [
+      "Selenium",
+      "Python",
+      "Postman",
+      "Jira",
+      "Manual testing",
+      "Automation testing"
+    ],
+    "years_of_experience": 2,
+    "education": [
+      "BCA, Silver Oak College, 2023"
+    ],
+    "strengths": [
+      "Practical experience in both manual and automation testing",
+      "Proficient with industry-standard tools like Selenium and Jira"
+    ],
+    "gaps": [
+      "Lack of detailed project descriptions and metrics beyond basic test counts"
+    ]
+  },
+  "resume_06.pdf": {
+    "candidate_name": "Karthik Subramanian",
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "MS Excel"
+    ],
+    "years_of_experience": null,
+    "education": [
+      "BE Mechanical Engineering, Riverside Engineering College, 2020"
+    ],
+    "strengths": [
+      "Clear experience in mechanical design and 3D modeling",
+      "Experience with quality control of manufacturing drawings"
+    ],
+    "gaps": [
+      "Total years of experience are not specified",
+      "Dates of employment are missing"
+    ]
+  },
+  "resume_07.txt": {
+    "candidate_name": "Divya Nair",
+    "skills": [
+      "Recruitment",
+      "Payroll",
+      "MS Excel",
+      "Communication"
+    ],
+    "years_of_experience": 6,
+    "education": [
+      "MBA Human Resources, Seaside Business School, 2020"
+    ],
+    "strengths": [
+      "Clear metrics of success provided in work experience, such as hiring 200 people for 5 hotels",
+      "Consistent work history in the human resources field"
+    ],
+    "gaps": [
+      "Lacks detailed prior work history beyond a single recent role",
+      "Does not include certifications or languages spoken"
+    ]
+  },
+  "resume_08.txt": {
+    "candidate_name": "Manoj Das",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Git"
+    ],
+    "years_of_experience": 1,
+    "education": [
+      "BTech Computer Science, Eastgate Institute, 2025"
+    ],
+    "strengths": [
+      "Clear and concise professional summary",
+      "Relevant hands-on experience with FastAPI and PostgreSQL"
+    ],
+    "gaps": [
+      "Missing phone number",
+      "Lack of detailed project descriptions"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+Resume
+
+Manoj Das
+Kolkata, West Bengal | manoj.das@example.com
+
+SUMMARY
+Python developer with 1 year of experience.
+
+SKILLS
+Python, FastAPI, PostgreSQL, Git
+
+EXPERIENCE
+Junior Python Developer,   Orbit Labs (2025 - 2026)
+- Built 4 APIs with FastAPI.
+- Connected the APIs to a PostgreSQL database.
+
+EDUCATION
+BTech Computer Science, Eastgate Institute, 2025
+
+Page 1 of 1
