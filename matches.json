@@ -1,0 +1,273 @@
+{
+  "Python Developer": [
+    {
+      "resume": "resume_08.txt",
+      "name": "Manoj Das",
+      "score_1": 75,
+      "score_2": 85,
+      "average": 80.0,
+      "matched_skills": [
+        "Python",
+        "FastAPI",
+        "Git"
+      ],
+      "missing_skills": [
+        "SQL",
+        "REST APIs"
+      ],
+      "reasoning": "The candidate has most of the required technical skills and meets the 1-year experience requirement. However, they lack explicit mentions of SQL and REST APIs, alongside minor gaps in project detail."
+    },
+    {
+      "resume": "resume_01.pdf",
+      "name": "Priya Raman",
+      "score_1": 52,
+      "score_2": 52,
+      "average": 52.0,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "missing_skills": [
+        "FastAPI",
+        "Git",
+        "REST APIs"
+      ],
+      "reasoning": "The candidate possesses 2 out of the 5 required technical skills and meets the minimum experience requirement with 3 years. Additional points are awarded for a relevant educational background and demonstrated impact in previous work."
+    },
+    {
+      "resume": "resume_02.pdf",
+      "name": "Arjun Mehta",
+      "score_1": 35,
+      "score_2": 35,
+      "average": 35.0,
+      "matched_skills": [
+        "Git",
+        "REST APIs"
+      ],
+      "missing_skills": [
+        "Python",
+        "FastAPI",
+        "SQL"
+      ],
+      "reasoning": "The candidate has 5 years of experience and matches some general development skills, but lacks the core required skills of Python, FastAPI, and SQL. Therefore, the score reflects partial alignment primarily due to general API and Git experience."
+    },
+    {
+      "resume": "resume_05.pdf",
+      "name": "Fatima Sheikh",
+      "score_1": 35,
+      "score_2": 34,
+      "average": 34.5,
+      "matched_skills": [
+        "Python"
+      ],
+      "missing_skills": [
+        "FastAPI",
+        "SQL",
+        "Git",
+        "REST APIs"
+      ],
+      "reasoning": "The candidate has the required Python skill and meets the minimum experience requirement. However, they lack several core technical skills such as FastAPI, SQL, Git, and REST APIs needed for the role."
+    },
+    {
+      "resume": "resume_03.pdf",
+      "name": "Sneha Iyer",
+      "score_1": 30,
+      "score_2": 30,
+      "average": 30.0,
+      "matched_skills": [
+        "Python"
+      ],
+      "missing_skills": [
+        "FastAPI",
+        "SQL",
+        "Git",
+        "REST APIs"
+      ],
+      "reasoning": "The candidate has only one of the required skills (Python) and lacks the required years of experience. The academic background and strengths add value, but missing key technical skills and experience limit the score."
+    },
+    {
+      "resume": "resume_07.txt",
+      "name": "Divya Nair",
+      "score_1": 0,
+      "score_2": 10,
+      "average": 5.0,
+      "matched_skills": [],
+      "missing_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Git",
+        "REST APIs"
+      ],
+      "reasoning": "The candidate lacks all the required technical skills for the Python Developer role. Additionally, the candidate's experience is in human resources rather than software development."
+    },
+    {
+      "resume": "resume_04.pdf",
+      "name": "Rahul Verma",
+      "score_1": 0,
+      "score_2": 0,
+      "average": 0.0,
+      "matched_skills": [],
+      "missing_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Git",
+        "REST APIs"
+      ],
+      "reasoning": "The candidate lacks all of the required technical skills for the Python Developer role. The background is entirely in digital marketing rather than software development."
+    },
+    {
+      "resume": "resume_06.pdf",
+      "name": "Karthik Subramanian",
+      "score_1": 0,
+      "score_2": 0,
+      "average": 0.0,
+      "matched_skills": [],
+      "missing_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Git",
+        "REST APIs"
+      ],
+      "reasoning": "The candidate has no matching skills for the Python Developer role. Additionally, the years of experience are not specified."
+    }
+  ],
+  "Data Analyst": [
+    {
+      "resume": "resume_01.pdf",
+      "name": "Priya Raman",
+      "score_1": 95,
+      "score_2": 95,
+      "average": 95.0,
+      "matched_skills": [
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Python",
+        "Pandas"
+      ],
+      "missing_skills": [],
+      "reasoning": "The candidate possesses all the required skills and meets the minimum experience requirement with 3 years of background. Additionally, the education in Computer Science and demonstrated impact strengthen the profile."
+    },
+    {
+      "resume": "resume_03.pdf",
+      "name": "Sneha Iyer",
+      "score_1": 45,
+      "score_2": 48,
+      "average": 46.5,
+      "matched_skills": [
+        "Python",
+        "Pandas"
+      ],
+      "missing_skills": [
+        "SQL",
+        "Excel",
+        "Power BI"
+      ],
+      "reasoning": "The candidate possesses two of the five required skills and has an educational background in data science. However, the years of experience is null, resulting in zero points for experience."
+    },
+    {
+      "resume": "resume_08.txt",
+      "name": "Manoj Das",
+      "score_1": 42,
+      "score_2": 34,
+      "average": 38.0,
+      "matched_skills": [
+        "Python"
+      ],
+      "missing_skills": [
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Pandas"
+      ],
+      "reasoning": "The candidate has the required years of experience and one matching skill (Python), but lacks most essential data analysis skills like SQL, Excel, Power BI, and Pandas. The education in Computer Science provides a minor baseline strength for technical aptitude."
+    },
+    {
+      "resume": "resume_05.pdf",
+      "name": "Fatima Sheikh",
+      "score_1": 15,
+      "score_2": 15,
+      "average": 15.0,
+      "matched_skills": [
+        "Python"
+      ],
+      "missing_skills": [
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Pandas"
+      ],
+      "reasoning": "The candidate has only one matching required skill and lacks essential data analysis competencies like SQL, Excel, and Power BI. However, they meet the minimum years of experience and possess a relevant degree background."
+    },
+    {
+      "resume": "resume_07.txt",
+      "name": "Divya Nair",
+      "score_1": 10,
+      "score_2": 15,
+      "average": 12.5,
+      "matched_skills": [
+        "Excel"
+      ],
+      "missing_skills": [
+        "SQL",
+        "Power BI",
+        "Python",
+        "Pandas"
+      ],
+      "reasoning": "The candidate has 6 years of experience and an MBA, but lacks the core technical skills required for a data analyst role. Only one required skill is matched, resulting in a low overall score."
+    },
+    {
+      "resume": "resume_02.pdf",
+      "name": "Arjun Mehta",
+      "score_1": 10,
+      "score_2": 10,
+      "average": 10.0,
+      "matched_skills": [
+        "SQL"
+      ],
+      "missing_skills": [
+        "Excel",
+        "Power BI",
+        "Python",
+        "Pandas"
+      ],
+      "reasoning": "The candidate has minimal skill overlap with the data analyst requirements, possessing only SQL while lacking core tools like Python, Excel, and Power BI. However, they meet the minimum experience threshold and bring general backend strengths."
+    },
+    {
+      "resume": "resume_06.pdf",
+      "name": "Karthik Subramanian",
+      "score_1": 10,
+      "score_2": 10,
+      "average": 10.0,
+      "matched_skills": [
+        "MS Excel"
+      ],
+      "missing_skills": [
+        "SQL",
+        "Power BI",
+        "Python",
+        "Pandas"
+      ],
+      "reasoning": "The candidate has only one matching skill and lacks the core data analysis technologies required for the role. Years of experience are unspecified and the educational background is in mechanical engineering rather than data analytics."
+    },
+    {
+      "resume": "resume_04.pdf",
+      "name": "Rahul Verma",
+      "score_1": 0,
+      "score_2": 10,
+      "average": 5.0,
+      "matched_skills": [],
+      "missing_skills": [
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Python",
+        "Pandas"
+      ],
+      "reasoning": "The candidate lacks all the required technical skills for the Data Analyst role. Consequently, they received zero points for skills despite having four years of experience in marketing."
+    }
+  ]
+}

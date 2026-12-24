@@ -1,0 +1,18 @@
+Manual check of 3 resumes
+
+resume_01.pdf: 0 errors
+resume_04.pdf: 0 errors
+resume_06.pdf: 0 errors
+Total: 0 errors
+
+Mistakes found:
+No mistakes found in these 3 resumes.
+Education is missing in resume_04 and the model gave an empty list.
+Years of experience is missing in resume_06 and the model gave null.
+
+Files that gave an error when running:
+
+resume_02.pdf
+Error - 503 UNAVAILABLE
+Reason: the Gemini model was busy at that time.
+Result: I ran the code again and it worked.

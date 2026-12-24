@@ -1,0 +1,22 @@
+
+Python Developer
+Rank | Name | Run 1 | Run 2 | Average | Same score
+1 | Manoj Das | 75 | 85 | 80.0 | no
+2 | Priya Raman | 52 | 52 | 52.0 | yes
+3 | Arjun Mehta | 35 | 35 | 35.0 | yes
+4 | Fatima Sheikh | 35 | 34 | 34.5 | no
+5 | Sneha Iyer | 30 | 30 | 30.0 | yes
+6 | Divya Nair | 0 | 10 | 5.0 | no
+7 | Rahul Verma | 0 | 0 | 0.0 | yes
+8 | Karthik Subramanian | 0 | 0 | 0.0 | yes
+
+Data Analyst
+Rank | Name | Run 1 | Run 2 | Average | Same score
+1 | Priya Raman | 95 | 95 | 95.0 | yes
+2 | Sneha Iyer | 45 | 48 | 46.5 | no
+3 | Manoj Das | 42 | 34 | 38.0 | no
+4 | Fatima Sheikh | 15 | 15 | 15.0 | yes
+5 | Divya Nair | 10 | 15 | 12.5 | no
+6 | Arjun Mehta | 10 | 10 | 10.0 | yes
+7 | Karthik Subramanian | 10 | 10 | 10.0 | yes
+8 | Rahul Verma | 0 | 10 | 5.0 | no

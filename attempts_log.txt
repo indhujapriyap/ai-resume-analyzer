@@ -1,0 +1,12 @@
+Messy resume
+Attempt 1: success, 552 tokens
+Empty resume
+Attempt 1: validation error ('skills',): List should have at least 1 item after validation, not 0. , 380 tokens
+Attempt 2: success, 518 tokens
+Messy resume
+Attempt 1: validation error ('years_of_experience',): Input should be less than or equal to 50. , 534 tokens
+Attempt 2: success, 768 tokens
+Empty resume
+Attempt 1: validation error ('skills',): List should have at least 1 item after validation, not 0. , 380 tokens
+Attempt 2: validation error ('skills',): List should have at least 1 item after validation, not 0. , 540 tokens
+Attempt 3: validation error ('skills',): List should have at least 1 item after validation, not 0. , 540 tokens
